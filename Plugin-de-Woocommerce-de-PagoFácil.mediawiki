@@ -1,2 +1,17 @@
-Welcome to the WooComercePlugin wiki!
-<a href="#">Test</a>
+<h1>Requerimientos</h1>
+* PHP 5.4 >=
+* Wordpress 3.5 >=
+* Sitio con certificado SSL
+<h1>Instalación</h1>
+1.Descargar el plugin de woocommerce de PagoFácil.
+Para descargar el plugin entrar al repositorio de GitHub en la siguiente dirección:
+https://github.com/PagoFacil/WooComercePlugin
+2. Presionar el boton que dice “Clone o Download”.
+3. Presionar download zip y guardar el archivo en zip.
+<h1>Instalación</h1>
+1. Entrar al admnisitrador de Wordpress.
+2. En el menu principal seleccionar la opción de Plugins > Añadir Nuevo
+3. Presionar el boton de subir plugin.
+4. En la opción de añadir plugin y presionar la opción de examinar y seleccionar el archivo descargado anteriormente.
+5. Seleccionar instalar ahora.
+<h1>Configurar</h1>
