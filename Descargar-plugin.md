@@ -1,4 +1,3 @@
-<h1>Descargar plugin de Woocommerce</h1>
 1.Descargar el plugin de woocommerce de PagoFácil.<br/>
 Para descargar el plugin entrar al repositorio de GitHub en la siguiente dirección:<br/>
 https://github.com/PagoFacil/WooComercePlugin<br/>
