@@ -2,7 +2,7 @@ En la configuración del plugin se solicitaran un juego de llaves las cuales se 
 Para obtener las llaves siga lo siguientes pasos:<br/>
 1.Iniciar sesión en el manager de PagoFácil.<br/>
 <a href="https://manager.pagofacil.net">https://manager.pagofacil.net</a><br/> 
-2. En el menu del lado derecho seleccionar el menu la opción de API.<br/>
+2. En el menu del lado izquierdo seleccionar el menu la opción de Apis.<br/>
 <img src="https://www.pagofacil.net/manuales/woocommerce/4.png"/><br/>
 3. En la siguiente pantalla aparecen las llaves que se solicitaran mas adelante en la configuración.<br/>
 <img src="https://www.pagofacil.net/manuales/woocommerce/5.png"/><br/>
