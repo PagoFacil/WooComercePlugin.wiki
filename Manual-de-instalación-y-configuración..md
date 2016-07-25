@@ -1,4 +1,4 @@
-<img src = "www.pagofacil.net/manuales/woocommerce/logo.png"/>
+<img src = "https://www.pagofacil.net/manuales/woocommerce/logo.png"/>
 <h1>Requerimientos</h1>
 * PHP 5.4 >=
 * Wordpress 3.5 >=
