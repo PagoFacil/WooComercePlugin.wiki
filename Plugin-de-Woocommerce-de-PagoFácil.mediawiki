@@ -3,8 +3,6 @@
 * Wordpress 3.5 >=
 * Sitio con certificado SSL
 <a href="#">Descargar Plugin</a>
-
 <a href="#">Instalación</a>
-
 <a href="#">Configuración</a>
 
