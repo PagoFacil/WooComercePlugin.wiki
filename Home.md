@@ -7,4 +7,4 @@
 <a href="https://github.com/PagoFacil/WooComercePlugin/wiki/Descargar">Descargar plugin</a><br/>
 <a href="https://github.com/PagoFacil/WooComercePlugin/wiki/Instalaci%C3%B3n">Instalación</a><br/>
 <a href="https://github.com/PagoFacil/WooComercePlugin/wiki/Configurar-pagos-por-tarjeta">Configuración pagos por tarjeta bancaria</a><br/>
-<a href="https://github.com/PagoFacil/WooComercePlugin/wiki/Configurar-pagos-por-tarjeta">Configuración de pagos en tienda de conveniencia</a><br/>
+<a href="https://github.com/PagoFacil/WooComercePlugin/wiki/Configurar-pagos-en-efectivo">Configuración de pagos en tienda de conveniencia</a><br/>
