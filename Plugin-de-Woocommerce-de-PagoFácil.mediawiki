@@ -2,7 +2,12 @@
 * PHP 5.4 >=
 * Wordpress 3.5 >=
 * Sitio con certificado SSL
+<h1>Menu</h1>
 <a href="#">Descargar Plugin</a>
+
 <a href="#">Instalación</a>
-<a href="#">Configuración</a>
+
+<a href="#">Configuración pagos por tarjeta bancaria</a>
+
+<a href="#">Configuración de pagos en tienda de conveniencia</a>
 
