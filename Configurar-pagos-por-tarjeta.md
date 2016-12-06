@@ -1,4 +1,4 @@
-Siga los siguientes pasos para la configuración de pagos por tarjeta.
+Siga los siguientes pasos para la configuración de pagos con tarjeta (crédito/débito).
 
 1.- En el menú de lado izquierdo, seleccione: Woocommerce > Ajustes, seleccionar la pestaña "Pago".<br/>
 <img src="https://www.pagofacil.net/manuales/woocommerce/PF_Woommerce_pago.png"/><br/>
