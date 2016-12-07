@@ -1,5 +1,5 @@
 En la configuración del plugin se solicitaran un juego de llaves las cuales se crean al momento de crear una cuenta con PagoFácil.<br/>
-Para obtener las llaves siga lo siguientes pasos:<br/>
+Para obtener las llaves siga los siguientes pasos:<br/>
 1.Iniciar sesión en el manager de PagoFácil.<br/>
 <a href="https://manager.pagofacil.net">https://manager.pagofacil.net</a><br/> 
 2. En el menu del lado izquierdo seleccionar el menu la opción de Apis.<br/>
