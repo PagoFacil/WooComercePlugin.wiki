@@ -3,4 +3,4 @@ Para descargar el plugin entrar al repositorio de GitHub en la siguiente direcci
 https://github.com/PagoFacil/WooComercePlugin<br/>
 2. Presionar el boton que dice “Clone o Download”.<br/>
 3. Presionar download zip y guardar el archivo en zip.<br/>
-<img src="https://www.pagofacil.net/manuales/woocommerce/1.png"><br/>
+<img src="https://sitio.pagofacil.net/manuales/woocommerce/1.png"><br/>
